@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: vibe-agent-backend
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    volumes:
+      - ./poc:/app/poc
+    ports:
+      - "8000:8000"

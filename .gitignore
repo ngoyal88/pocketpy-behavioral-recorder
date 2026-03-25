@@ -1,0 +1,6 @@
+.env
+__pycache__/
+build/
+pocketpy/
+godot-pocketpy/
+.vscode/
